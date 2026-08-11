@@ -104,6 +104,8 @@ deepseek completions fish > ~/.config/fish/completions/deepseek.fish
 
 ### 微信扫码（推荐）
 
+> **⚠️ 首次使用?** 运行 `deepseek login` 之前,请先在 [个人设置页](https://platform.deepseek.com/profile)(设置 → 绑定微信)将微信与你的 DeepSeek 账号关联。如果微信账号未关联已有 DeepSeek 账号,扫码登录会被重定向到**手机号绑定页面**(`/mobile_verification`),该页面需要浏览器交互,CLI 无法自动完成,登录会失败。这是**一次性**步骤,绑定完成后 `deepseek login` 即可直接使用。
+
 ```bash
 deepseek login
 ```

@@ -104,6 +104,8 @@ deepseek completions fish > ~/.config/fish/completions/deepseek.fish
 
 ### WeChat QR (recommended)
 
+> **⚠️ First time?** Before running `deepseek login`, bind WeChat to your account on the [profile page](https://platform.deepseek.com/profile) (Settings → bind WeChat). Your WeChat must be linked to an existing DeepSeek account. If it isn't, the login flow gets redirected to a **mobile phone binding page** (`/mobile_verification`) that requires in-browser interaction — the CLI cannot complete it, and the login fails. This is a one-time step; after binding, `deepseek login` works directly.
+
 ```bash
 deepseek login
 ```
